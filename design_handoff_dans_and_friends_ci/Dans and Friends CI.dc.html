@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;700&family=Archivo:wdth,wght@62..125,400..900&family=Bagel+Fat+One&family=Martian+Mono:wght@400;600&family=Young+Serif&family=Courier+Prime:wght@400;700&family=Dela+Gothic+One&family=Familjen+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#E9E6E1;font-family:'Hanken Grotesk',sans-serif;color:#1d1b19}a{color:#1d1b19}a:hover{color:#D7372B}</style>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Atkinson+Hyperlegible:wght@400;700&family=Grenze+Gotisch:wght@500;700;900&family=Onest:wght@400;600&family=Rokkitt:wght@400;700;900&family=Chivo+Mono:wght@400;600&family=Corben:wght@400;700&family=Red+Hat+Text:wght@400;600&family=Titan+One&family=Gabarito:wght@400;600;800&display=swap" rel="stylesheet">
+</helmet>
+<section style="padding:56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#6b655e">Runde 2 · Bayerisch neu aufgelegt · Wirtshaus + Backstube + Kleine Freunde</div>
+<div style="font-size:36px;font-weight:700">dans and friends — 5 neue Richtungen</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+
+<!-- 2a -->
+<div id="2a" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">2a</span><span style="font-weight:700;font-size:20px">Raute neu</span><span style="color:#6b655e;font-size:15px">Weiß-Blau ohne Kitsch, die Raute als modernes Muster</span></div>
+<div style="background:#1B4FA0;height:360px;display:grid;grid-template-columns:1fr 220px;overflow:hidden">
+<div style="padding:36px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;color:#fff">
+<div style="font-family:'Big Shoulders Display';font-weight:900;font-size:96px;line-height:.85;text-transform:uppercase;white-space:nowrap">Dans<br>and Friends</div>
+<div style="font-family:'Atkinson Hyperlegible';font-size:16px;color:#A9CBEF">Bayerische Küche, neu aufgelegt</div>
+</div>
+<div style="position:relative;overflow:hidden"><div style="position:absolute;inset:-150%;background:repeating-conic-gradient(#A9CBEF 0 25%,#fff 0 50%) 0 0/44px 44px;transform:scaleY(.62) rotate(45deg)"></div></div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+<div style="background:#fff;outline:1px solid #e5e5e5;height:180px;display:flex;align-items:center;justify-content:center"><div style="width:110px;height:110px;background:#1B4FA0;transform:scaleY(.7) rotate(45deg);display:flex;align-items:center;justify-content:center"><span style="transform:rotate(-45deg) scaleY(1.43);font-family:'Big Shoulders Display';font-weight:900;font-size:40px;color:#fff">D&amp;F</span></div></div>
+<div style="background:#E2A72E;height:180px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;color:#1B2A4A"><div style="font-family:'Atkinson Hyperlegible';font-size:13px;font-weight:700">DANS AND FRIENDS</div><div style="font-family:'Big Shoulders Display';font-weight:900;font-size:56px;line-height:.9;text-transform:uppercase">Backstube</div></div>
+<div style="background:#A9CBEF;height:180px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;color:#1B2A4A"><div style="font-family:'Atkinson Hyperlegible';font-size:13px;font-weight:700">DANS AND FRIENDS</div><div style="font-family:'Big Shoulders Display';font-weight:900;font-size:48px;line-height:.9;text-transform:uppercase">Kleine Freunde</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#1B4FA0"></div><div style="font-size:13px"><b>Königsblau</b> #1B4FA0</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#A9CBEF"></div><div style="font-size:13px"><b>Föhnhimmel</b> #A9CBEF</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#E2A72E"></div><div style="font-size:13px"><b>Senf</b> #E2A72E</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#1B2A4A"></div><div style="font-size:13px"><b>Nacht</b> #1B2A4A</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#fff;border:1px solid #ddd"></div><div style="font-size:13px"><b>Weiß</b> #FFFFFF</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Big Shoulders Display';font-weight:900;font-size:40px;text-transform:uppercase">Big Shoulders</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text</div><div style="font-family:'Atkinson Hyperlegible';font-size:36px">Atkinson Hyperlegible</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start">
+<div style="background:#fff;outline:1px solid #e5e5e5;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;font-family:'Atkinson Hyperlegible';color:#1B2A4A">
+<div style="font-family:'Big Shoulders Display';font-weight:900;font-size:34px;color:#1B4FA0;text-transform:uppercase">Wirtshaus</div>
+<div style="display:flex;justify-content:space-between;font-size:14px"><span><b>Kronfleisch</b><br>Kren, Schnittlauch-Öl</span><span>19</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px"><span><b>Obatzda neu</b><br>Brezn-Crunch, Radieserl</span><span>9</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px"><span><b>Zoigl vom Fass</b><br>0,5 l</span><span>4,8</span></div>
+<div style="margin-top:auto;height:18px;position:relative;overflow:hidden"><div style="position:absolute;inset:-300%;background:repeating-conic-gradient(#1B4FA0 0 25%,#fff 0 50%) 0 0/16px 16px;transform:scaleY(.62) rotate(45deg)"></div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="background:#E9DCC4;height:300px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border-top:10px dashed #fff">
+<div style="background:#E2A72E;padding:16px 18px;color:#1B2A4A;text-align:center"><div style="font-family:'Big Shoulders Display';font-weight:900;font-size:36px;line-height:.9">BACKSTUBE</div><div style="font-family:'Atkinson Hyperlegible';font-size:12px;margin-top:6px">Dinkel · Roggen · Sauerteig</div></div>
+<div style="font-family:'Atkinson Hyperlegible';font-size:12px;color:#1B2A4A">Gesund. Und trotzdem gut.</div>
+</div>
+<div style="font-size:12px;color:#6b655e">Brottüte</div>
+</div>
+<div style="background:#A9CBEF;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#1B2A4A;font-family:'Atkinson Hyperlegible'">
+<div style="font-family:'Big Shoulders Display';font-weight:900;font-size:34px;line-height:.9">KLEINE<br>FREUNDE</div>
+<div style="font-size:14px;background:#fff;padding:10px"><b>Mini-Knödel</b> mit Rahmsoße · 7</div>
+<div style="font-size:14px;background:#fff;padding:10px"><b>Kaiserschmarrn</b> mit Apfel · 6</div>
+<div style="margin-top:auto;font-size:13px;border:2px dashed #1B4FA0;padding:12px;text-align:center">Mal hier deinen Lieblingsteller</div>
+</div>
+</div>
+</sc-if>
+</div>
+
+<!-- 2b -->
+<div id="2b" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">2b</span><span style="font-weight:700;font-size:20px">Gotisch modern</span><span style="color:#6b655e;font-size:15px">Wirtshausschrift neu gedacht, Tannengrün &amp; Bernstein</span></div>
+<div style="background:#1F3A2E;height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#F2EEE4">
+<div style="font-family:'Onest';font-size:13px;letter-spacing:.3em;color:#C9822B">WIRTSHAUS · BACKSTUBE</div>
+<div style="font-family:'Grenze Gotisch';font-weight:700;font-size:130px;line-height:.85">Dans</div>
+<div style="font-family:'Onest';font-weight:600;font-size:34px;letter-spacing:.02em">and friends</div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+<div style="background:#C9822B;height:180px;display:flex;align-items:center;justify-content:center"><div style="width:120px;height:120px;border-radius:50%;background:#1F3A2E;display:flex;align-items:center;justify-content:center;font-family:'Grenze Gotisch';font-weight:700;font-size:72px;color:#F2EEE4">D</div></div>
+<div style="background:#F2EEE4;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#1F3A2E"><div style="font-family:'Grenze Gotisch';font-weight:700;font-size:58px;line-height:1">Backstube</div><div style="font-family:'Onest';font-size:13px;letter-spacing:.2em">VON DANS AND FRIENDS</div></div>
+<div style="background:#E8A6A0;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#1F3A2E"><div style="font-family:'Grenze Gotisch';font-weight:700;font-size:50px;line-height:1">Kleine Freunde</div><div style="font-family:'Onest';font-size:13px;letter-spacing:.2em">KINDERKARTE</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#1F3A2E"></div><div style="font-size:13px"><b>Tanne</b> #1F3A2E</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#C9822B"></div><div style="font-size:13px"><b>Zoigl</b> #C9822B</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#F2EEE4;border:1px solid #e2ddd0"></div><div style="font-size:13px"><b>Kreide</b> #F2EEE4</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#E8A6A0"></div><div style="font-size:13px"><b>Radieserl</b> #E8A6A0</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#14231C"></div><div style="font-size:13px"><b>Wald</b> #14231C</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Grenze Gotisch';font-weight:700;font-size:44px">Grenze Gotisch</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text</div><div style="font-family:'Onest';font-size:38px">Onest</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start">
+<div style="background:#F2EEE4;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;font-family:'Onest';color:#1F3A2E;text-align:center">
+<div style="font-family:'Grenze Gotisch';font-weight:700;font-size:36px">Speisen</div>
+<div style="font-size:14px"><b>Kronfleisch</b><br>Kren, Essiggurke, Bauernbrot<br><span style="color:#C9822B;font-weight:600">19</span></div>
+<div style="font-size:14px"><b>Schweinsbackerl</b><br>Malzjus, Selleriepüree<br><span style="color:#C9822B;font-weight:600">23</span></div>
+<div style="margin-top:auto;background:#1F3A2E;color:#F2EEE4;padding:10px;font-size:13px">Heute: <b>Zoigl</b> aus der Oberpfalz</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="background:#E9DCC4;height:300px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border-top:10px dashed #fff">
+<div style="width:150px;height:150px;border-radius:50%;background:#1F3A2E;color:#F2EEE4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px"><div style="font-family:'Grenze Gotisch';font-weight:700;font-size:34px">Backstube</div><div style="font-family:'Onest';font-size:11px;color:#C9822B">100 % VOLLKORN</div></div>
+</div>
+<div style="font-size:12px;color:#6b655e">Brottüte mit Sticker</div>
+</div>
+<div style="background:#E8A6A0;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#1F3A2E;font-family:'Onest'">
+<div style="font-family:'Grenze Gotisch';font-weight:700;font-size:36px;line-height:1">Kleine Freunde</div>
+<div style="font-size:14px;border-bottom:1px solid #1F3A2E;padding-bottom:8px"><b>Wiener vom Kalb</b>, Kartoffelsalat · 8</div>
+<div style="font-size:14px;border-bottom:1px solid #1F3A2E;padding-bottom:8px"><b>Dampfnudel</b>, Vanillesoße · 6</div>
+<div style="margin-top:auto;font-size:13px">Jedes Kind bekommt ein Stück Brezenteig zum Selberformen.</div>
+</div>
+</div>
+</sc-if>
+</div>
+
+<!-- 2c -->
+<div id="2c" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">2c</span><span style="font-weight:700;font-size:20px">Zoiglstern</span><span style="color:#6b655e;font-size:15px">Der Zoigl-Stern als Signet, Slab-Schrift, Malz &amp; Hopfen</span></div>
+<div style="background:#3B2418;height:360px;display:grid;grid-template-columns:240px 1fr;align-items:center;padding:0 40px;gap:24px">
+<div style="position:relative;width:200px;height:220px"><div style="position:absolute;inset:0;background:#E4B866;clip-path:polygon(50% 0,100% 75%,0 75%)"></div><div style="position:absolute;inset:0;background:#E4B866;clip-path:polygon(50% 100%,100% 25%,0 25%)"></div><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Rokkitt';font-weight:900;font-size:40px;color:#3B2418">D&amp;F</div></div>
+<div style="display:flex;flex-direction:column;gap:10px;color:#FAF6EE">
+<div style="font-family:'Rokkitt';font-weight:900;font-size:96px;line-height:.85">dans and friends</div>
+<div style="font-family:'Chivo Mono';font-size:13px;color:#E4B866;letter-spacing:.1em">ZOIGL · KÜCHE · BACKSTUBE</div>
+</div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+<div style="background:#E4B866;height:180px;display:flex;align-items:center;justify-content:center"><div style="position:relative;width:100px;height:110px"><div style="position:absolute;inset:0;background:#3B2418;clip-path:polygon(50% 0,100% 75%,0 75%)"></div><div style="position:absolute;inset:0;background:#3B2418;clip-path:polygon(50% 100%,100% 25%,0 25%)"></div></div></div>
+<div style="background:#FAF6EE;outline:1px solid #ece5d6;height:180px;display:flex;flex-direction:column;justify-content:center;padding:0 24px;color:#3B2418"><div style="font-family:'Chivo Mono';font-size:12px">dans and friends</div><div style="font-family:'Rokkitt';font-weight:900;font-size:56px;line-height:.9">Backstube</div></div>
+<div style="background:#8FA14B;height:180px;display:flex;flex-direction:column;justify-content:center;padding:0 24px;color:#22160F"><div style="font-family:'Chivo Mono';font-size:12px">dans and friends</div><div style="font-family:'Rokkitt';font-weight:900;font-size:50px;line-height:.9">Kleine Freunde</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#3B2418"></div><div style="font-size:13px"><b>Eiche</b> #3B2418</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#E4B866"></div><div style="font-size:13px"><b>Malz</b> #E4B866</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#8FA14B"></div><div style="font-size:13px"><b>Hopfen</b> #8FA14B</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#FAF6EE;border:1px solid #ece5d6"></div><div style="font-size:13px"><b>Schaum</b> #FAF6EE</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#B5452C"></div><div style="font-size:13px"><b>Kruste</b> #B5452C</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Rokkitt';font-weight:900;font-size:44px">Rokkitt Black</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text / Details</div><div style="font-family:'Chivo Mono';font-size:32px;padding-top:6px">Chivo Mono</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start">
+<div style="background:#FAF6EE;outline:1px solid #ece5d6;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#3B2418">
+<div style="font-family:'Rokkitt';font-weight:900;font-size:34px">Vom Herd</div>
+<div style="font-family:'Chivo Mono';font-size:12px;display:flex;justify-content:space-between;gap:8px"><span>KRONFLEISCH, KREN, BRAUNE BUTTER</span><span>19</span></div>
+<div style="font-family:'Chivo Mono';font-size:12px;display:flex;justify-content:space-between;gap:8px"><span>ZOIGL-ZWIEBELN, BERGKÄSE, BROT</span><span>11</span></div>
+<div style="font-family:'Chivo Mono';font-size:12px;display:flex;justify-content:space-between;gap:8px"><span>RAHMSCHWAMMERL, SEMMELKNÖDEL</span><span>16</span></div>
+<div style="margin-top:auto;background:#3B2418;color:#E4B866;font-family:'Chivo Mono';font-size:12px;padding:10px">ZOIGL HEUTE: GESTECKT ✓</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="background:#E9DCC4;height:300px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border-top:10px dashed #fff;color:#3B2418">
+<div style="position:relative;width:70px;height:78px"><div style="position:absolute;inset:0;background:#B5452C;clip-path:polygon(50% 0,100% 75%,0 75%)"></div><div style="position:absolute;inset:0;background:#B5452C;clip-path:polygon(50% 100%,100% 25%,0 25%)"></div></div>
+<div style="font-family:'Rokkitt';font-weight:900;font-size:36px">Backstube</div>
+<div style="font-family:'Chivo Mono';font-size:11px">ROGGEN-SAUERTEIG · 750 G</div>
+</div>
+<div style="font-size:12px;color:#6b655e">Brottüte</div>
+</div>
+<div style="background:#8FA14B;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#22160F">
+<div style="font-family:'Rokkitt';font-weight:900;font-size:34px;line-height:.9">Kleine<br>Freunde</div>
+<div style="font-family:'Chivo Mono';font-size:12px;background:#FAF6EE;padding:10px">KNÖDEL-BÄLLE MIT SOSSE · 7</div>
+<div style="font-family:'Chivo Mono';font-size:12px;background:#FAF6EE;padding:10px">APFELKÜCHERL · 5</div>
+<div style="margin-top:auto;font-family:'Chivo Mono';font-size:12px">Sammle 5 Sterne = 1 Kugel Eis</div>
+</div>
+</div>
+</sc-if>
+</div>
+
+<!-- 2d -->
+<div id="2d" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">2d</span><span style="font-weight:700;font-size:20px">Dinkel &amp; Salbei</span><span style="color:#6b655e;font-size:15px">Hell und gesund, die Backstube steht gleichwertig daneben</span></div>
+<div style="background:#E9D9B8;height:360px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;color:#5A3A26">
+<div style="font-family:'Corben';font-weight:700;font-size:96px;line-height:.95;text-align:center">dans<br><span style="font-weight:400;font-size:52px;color:#7D9A78">and friends</span></div>
+<div style="display:flex;gap:10px;font-family:'Red Hat Text';font-weight:600;font-size:13px"><span style="background:#5A3A26;color:#E9D9B8;padding:6px 12px;border-radius:99px">Wirtshaus</span><span style="background:#7D9A78;color:#fff;padding:6px 12px;border-radius:99px">Backstube</span><span style="background:#D0473F;color:#fff;padding:6px 12px;border-radius:99px">Kleine Freunde</span></div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+<div style="background:#7D9A78;height:180px;display:flex;align-items:center;justify-content:center"><div style="width:120px;height:120px;border-radius:50% 50% 50% 8px;background:#F7F1E3;display:flex;align-items:center;justify-content:center;font-family:'Corben';font-weight:700;font-size:44px;color:#5A3A26">d&amp;f</div></div>
+<div style="background:#F7F1E3;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#5A3A26"><div style="font-family:'Corben';font-weight:700;font-size:50px;line-height:1">Backstube</div><div style="font-family:'Red Hat Text';font-size:14px;color:#7D9A78;font-weight:600">gesund, aber lecker</div></div>
+<div style="background:#D0473F;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff"><div style="font-family:'Corben';font-weight:700;font-size:44px;line-height:1">Kleine Freunde</div><div style="font-family:'Red Hat Text';font-size:14px;font-weight:600">für alle unter 12</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#E9D9B8"></div><div style="font-size:13px"><b>Dinkel</b> #E9D9B8</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#7D9A78"></div><div style="font-size:13px"><b>Salbei</b> #7D9A78</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#5A3A26"></div><div style="font-size:13px"><b>Roggen</b> #5A3A26</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#D0473F"></div><div style="font-size:13px"><b>Radieserl</b> #D0473F</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#F7F1E3;border:1px solid #e8dfcb"></div><div style="font-size:13px"><b>Mehl</b> #F7F1E3</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Corben';font-weight:700;font-size:40px">Corben</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text</div><div style="font-family:'Red Hat Text';font-size:38px">Red Hat Text</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start">
+<div style="background:#F7F1E3;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#5A3A26;font-family:'Red Hat Text'">
+<div style="font-family:'Corben';font-weight:700;font-size:30px">Wirtshaus</div>
+<div style="font-size:14px"><b>Kronfleisch</b> · 19<br>Meerrettich, Rote Bete, Dinkelbrot</div>
+<div style="font-size:14px"><b>Zoigl-Linsen</b> · 14<br>Spätzle aus Vollkorn, Speck optional</div>
+<div style="font-size:14px"><b>Zoigl</b> vom Fass · 4,8</div>
+<div style="margin-top:auto;font-size:12px;color:#7D9A78;font-weight:600">Alles auch als halbe Portion</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="background:#E9D9B8;height:300px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;justify-content:center;border-top:10px dashed #fff;color:#5A3A26">
+<div style="background:#7D9A78;color:#fff;padding:16px;border-radius:16px 16px 16px 4px"><div style="font-family:'Corben';font-weight:700;font-size:28px">Backstube</div><div style="font-family:'Red Hat Text';font-size:13px">Dinkel-Saaten-Laib · ohne Zucker</div></div>
+<div style="font-family:'Red Hat Text';font-size:12px">Täglich frisch ab 7 Uhr</div>
+</div>
+<div style="font-size:12px;color:#6b655e">Brottüte</div>
+</div>
+<div style="background:#D0473F;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#fff;font-family:'Red Hat Text'">
+<div style="font-family:'Corben';font-weight:700;font-size:30px;line-height:1">Kleine Freunde</div>
+<div style="font-size:14px;background:#fff;color:#5A3A26;padding:10px;border-radius:12px"><b>Bunter Teller</b>: Gemüsesticks, Obatzda-Dip, Brezn · 7</div>
+<div style="font-size:14px;background:#fff;color:#5A3A26;padding:10px;border-radius:12px"><b>Hafer-Pfannkuchen</b> mit Beeren · 6</div>
+<div style="margin-top:auto;font-size:13px;font-weight:600">Sonntags: Backen mit Kindern</div>
+</div>
+</div>
+</sc-if>
+</div>
+
+<!-- 2e -->
+<div id="2e" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">2e</span><span style="font-weight:700;font-size:20px">Biergarten-Pop</span><span style="color:#6b655e;font-size:15px">Familienfreundlich, verspielt, Brezn-Ocker &amp; Kastanien</span></div>
+<div style="background:#FFF6E6;height:360px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden">
+<div style="padding:36px;display:flex;flex-direction:column;justify-content:center;gap:10px;color:#1C2A44">
+<div style="font-family:'Titan One';font-size:92px;line-height:.9;color:#C9772E">dans</div>
+<div style="font-family:'Titan One';font-size:54px;line-height:.95">and friends</div>
+<div style="font-family:'Gabarito';font-weight:600;font-size:16px;color:#3F8F4F">Bayerisch. Neu. Für alle Großen und Kleinen.</div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr">
+<div style="background:#C9772E;border-radius:0 0 100% 0"></div><div style="background:#8EC5F0;border-radius:50%"></div>
+<div style="background:#3F8F4F;border-radius:50% 50% 0 0"></div><div style="background:#1C2A44"></div>
+</div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+<div style="background:#8EC5F0;height:180px;display:flex;align-items:center;justify-content:center"><div style="width:120px;height:120px;border-radius:50%;background:#C9772E;display:flex;align-items:center;justify-content:center;font-family:'Titan One';font-size:40px;color:#FFF6E6">d&amp;f</div></div>
+<div style="background:#3F8F4F;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFF6E6"><div style="font-family:'Titan One';font-size:46px;line-height:1">Backstube</div><div style="font-family:'Gabarito';font-weight:600;font-size:14px">gesund &amp; lecker</div></div>
+<div style="background:#1C2A44;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#8EC5F0"><div style="font-family:'Titan One';font-size:40px;line-height:1">Kleine Freunde</div><div style="font-family:'Gabarito';font-weight:600;font-size:14px;color:#FFF6E6">Kinderkarte &amp; Spielecke</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#C9772E"></div><div style="font-size:13px"><b>Brezn</b> #C9772E</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#3F8F4F"></div><div style="font-size:13px"><b>Kastanie</b> #3F8F4F</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#8EC5F0"></div><div style="font-size:13px"><b>Himmel</b> #8EC5F0</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#1C2A44"></div><div style="font-size:13px"><b>Abend</b> #1C2A44</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:64px;background:#FFF6E6;border:1px solid #efe3cc"></div><div style="font-size:13px"><b>Creme</b> #FFF6E6</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Titan One';font-size:40px">Titan One</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text</div><div style="font-family:'Gabarito';font-weight:600;font-size:40px">Gabarito</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start">
+<div style="background:#FFF6E6;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#1C2A44;font-family:'Gabarito'">
+<div style="font-family:'Titan One';font-size:30px;color:#C9772E">Brotzeit &amp; mehr</div>
+<div style="display:flex;justify-content:space-between;font-size:15px"><span><b>Kronfleisch</b>, Kren</span><span>19</span></div>
+<div style="display:flex;justify-content:space-between;font-size:15px"><span><b>Ofenkartoffel</b>, Obatzda</span><span>12</span></div>
+<div style="display:flex;justify-content:space-between;font-size:15px"><span><b>Zoigl</b> 0,5 l</span><span>4,8</span></div>
+<div style="margin-top:auto;align-self:flex-start;background:#3F8F4F;color:#FFF6E6;font-weight:600;font-size:13px;padding:6px 12px;border-radius:99px">vegetarisch möglich</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="background:#E9DCC4;height:300px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border-top:10px dashed #fff">
+<div style="background:#3F8F4F;color:#FFF6E6;width:170px;height:170px;border-radius:50% 50% 12px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px"><div style="font-family:'Titan One';font-size:30px">Backstube</div><div style="font-family:'Gabarito';font-size:12px;font-weight:600">Haferzopf · Dinkel</div></div>
+</div>
+<div style="font-size:12px;color:#6b655e">Brottüte</div>
+</div>
+<div style="background:#8EC5F0;height:360px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#1C2A44;font-family:'Gabarito'">
+<div style="font-family:'Titan One';font-size:30px;line-height:1">Kleine Freunde</div>
+<div style="font-size:15px;background:#FFF6E6;padding:10px;border-radius:14px"><b>Mini-Schnitzel</b> &amp; Gurkensalat · 8</div>
+<div style="font-size:15px;background:#FFF6E6;padding:10px;border-radius:14px"><b>Brezn-Männchen</b> zum Selberbacken · 4</div>
+<div style="margin-top:auto;display:flex;gap:8px"><span style="width:28px;height:28px;border-radius:50%;border:2px solid #1C2A44"></span><span style="width:28px;height:28px;border-radius:50%;border:2px solid #1C2A44"></span><span style="width:28px;height:28px;border-radius:50%;border:2px solid #1C2A44"></span><span style="font-size:13px;font-weight:600;align-self:center">Stempel sammeln</span></div>
+</div>
+</div>
+</sc-if>
+</div>
+
+</div>
+</section>
+<section style="padding:56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#6b655e">Runde 1 · Corporate Identity</div>
+<div style="font-size:36px;font-weight:700">dans and friends — 5 Richtungen</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+
+<!-- 1a -->
+<div id="1a" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">1a</span><span style="font-weight:700;font-size:20px">Lange Tafel</span><span style="color:#6b655e;font-size:15px">Warmes Bistro, Serifen-Wortmarke, Tomatenrot</span></div>
+<div style="background:#F4EDE1;height:340px;display:flex;flex-direction:column;justify-content:center;align-items:center">
+<div style="font-family:'Gloock',serif;color:#2A1A14;font-size:120px;line-height:.9;letter-spacing:-.02em">dans</div>
+<div style="font-family:'Gloock',serif;color:#2A1A14;font-size:64px;line-height:1;display:flex;align-items:baseline;gap:14px"><span style="color:#D7372B;font-size:96px">&amp;</span>friends</div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:200px 1fr;gap:20px">
+<div style="background:#D7372B;height:200px;display:flex;align-items:center;justify-content:center"><div style="width:130px;height:130px;border:2px solid #F4EDE1;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Gloock',serif;color:#F4EDE1;font-size:44px">d&amp;f</div></div>
+<div style="background:#2A1A14;height:200px;display:flex;align-items:center;justify-content:center;font-family:'Gloock',serif;color:#F4EDE1;font-size:54px">dans <span style="color:#F2C9B8;padding:0 10px">&amp;</span> friends</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#D7372B"></div><div style="font-size:13px"><b>Tomate</b> #D7372B</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#F4EDE1;border:1px solid #e4dccd"></div><div style="font-size:13px"><b>Leinen</b> #F4EDE1</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#2A1A14"></div><div style="font-size:13px"><b>Espresso</b> #2A1A14</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#F2C9B8"></div><div style="font-size:13px"><b>Pfirsich</b> #F2C9B8</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Gloock',serif;font-size:40px">Gloock</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text</div><div style="font-family:'Hanken Grotesk';font-size:40px;font-weight:500">Hanken Grotesk</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:240px 1fr 260px;gap:20px;align-items:start">
+<div style="background:#F4EDE1;height:340px;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;color:#2A1A14">
+<div style="font-family:'Gloock',serif;font-size:26px;text-align:center">d<span style="color:#D7372B">&amp;</span>f</div>
+<div style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-align:center;color:#D7372B">Zum Teilen</div>
+<div style="font-family:'Gloock',serif;font-size:17px;display:flex;justify-content:space-between"><span>Burrata, Pfirsich</span><span>14</span></div>
+<div style="font-family:'Gloock',serif;font-size:17px;display:flex;justify-content:space-between"><span>Brot &amp; Salzbutter</span><span>6</span></div>
+<div style="font-family:'Gloock',serif;font-size:17px;display:flex;justify-content:space-between"><span>Lammschulter</span><span>48</span></div>
+<div style="margin-top:auto;font-size:11px;text-align:center">Speisekarte</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div style="background:#D7372B;height:150px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;color:#F4EDE1"><div style="font-family:'Gloock',serif;font-size:30px">dans &amp; friends</div><div style="font-size:13px;line-height:1.5">Dan · Gastgeber<br>hallo@dansandfriends.de</div></div>
+<div style="font-size:12px;color:#6b655e">Visitenkarte · Speisekarte · Social Post</div>
+</div>
+<div style="background:#2A1A14;height:260px;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;color:#F4EDE1"><div style="font-family:'Gloock',serif;font-size:36px;line-height:1.05">Ein Tisch.<br>Alle Freunde.</div><div style="font-size:13px;color:#F2C9B8">Ab Freitag geöffnet</div></div>
+</div>
+</sc-if>
+</div>
+
+<!-- 1b -->
+<div id="1b" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">1b</span><span style="font-weight:700;font-size:20px">Kantine</span><span style="color:#6b655e;font-size:15px">Schweizer Raster, schmale Versalien, Signalgrün</span></div>
+<div style="background:#EFEFEA;height:340px;padding:36px;box-sizing:border-box;display:flex;justify-content:space-between;align-items:flex-end">
+<div style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 62;font-weight:800;color:#111;font-size:110px;line-height:.84;letter-spacing:-.01em;text-transform:uppercase">Dans<br><span style="color:#1E9E55">and</span><br>Friends</div>
+<div style="font-family:'Archivo';font-size:13px;font-weight:600;text-align:right;line-height:1.5;color:#111">ESSEN<br>TRINKEN<br>BLEIBEN</div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:200px 1fr;gap:20px">
+<div style="background:#1E9E55;height:200px;display:flex;align-items:center;justify-content:center;font-family:'Archivo';font-variation-settings:'wdth' 62;font-weight:900;font-size:96px;color:#111">D+F</div>
+<div style="background:#111;height:200px;display:flex;align-items:center;padding:0 32px;font-family:'Archivo';font-variation-settings:'wdth' 62;font-weight:800;font-size:64px;color:#EFEFEA;text-transform:uppercase;gap:16px">Dans <span style="color:#1E9E55">and</span> Friends</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#1E9E55"></div><div style="font-size:13px"><b>Signal</b> #1E9E55</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#111"></div><div style="font-size:13px"><b>Tinte</b> #111111</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#EFEFEA;border:1px solid #ddd"></div><div style="font-size:13px"><b>Papier</b> #EFEFEA</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#B9B9B2"></div><div style="font-size:13px"><b>Beton</b> #B9B9B2</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Archivo';font-variation-settings:'wdth' 62;font-weight:800;font-size:40px;text-transform:uppercase">Archivo Condensed</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text</div><div style="font-family:'Archivo';font-size:40px;font-weight:400">Archivo Regular</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:240px 1fr 260px;gap:20px;align-items:start">
+<div style="background:#EFEFEA;height:340px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;gap:0;font-family:'Archivo';color:#111">
+<div style="font-variation-settings:'wdth' 62;font-weight:800;font-size:28px;text-transform:uppercase;border-bottom:2px solid #111;padding-bottom:8px">Mittag</div>
+<div style="display:flex;justify-content:space-between;font-size:14px;padding:10px 0;border-bottom:1px solid #B9B9B2"><span>01 Linsen-Dal</span><span>11</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px;padding:10px 0;border-bottom:1px solid #B9B9B2"><span>02 Schnitzel</span><span>16</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px;padding:10px 0;border-bottom:1px solid #B9B9B2"><span>03 Grüner Salat</span><span>9</span></div>
+<div style="margin-top:auto;background:#1E9E55;font-weight:700;font-size:12px;padding:8px;text-transform:uppercase">Täglich 12–15 Uhr</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div style="background:#111;height:150px;padding:20px;box-sizing:border-box;display:flex;justify-content:space-between;color:#EFEFEA;font-family:'Archivo'"><div style="font-variation-settings:'wdth' 62;font-weight:900;font-size:56px;color:#1E9E55;line-height:.9">D+F</div><div style="font-size:13px;line-height:1.5;text-align:right;align-self:flex-end">Dan<br>Gastgeber<br>dansandfriends.de</div></div>
+<div style="font-size:12px;color:#6b655e">Visitenkarte · Tageskarte · Social Post</div>
+</div>
+<div style="background:#1E9E55;height:260px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;font-family:'Archivo';color:#111"><div style="font-size:13px;font-weight:700">NEU IN DER STADT</div><div style="font-variation-settings:'wdth' 62;font-weight:900;font-size:64px;line-height:.85;text-transform:uppercase">Bring<br>deine<br>Leute</div></div>
+</div>
+</sc-if>
+</div>
+
+<!-- 1c -->
+<div id="1c" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">1c</span><span style="font-weight:700;font-size:20px">Spätschicht</span><span style="color:#6b655e;font-size:15px">Bar-Energie, fette runde Type, Aubergine &amp; Säuregelb</span></div>
+<div style="background:#2B1433;height:340px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px">
+<div style="font-family:'Bagel Fat One',sans-serif;color:#E6F24A;font-size:104px;line-height:.9;text-align:center;transform:rotate(-4deg)">dans and<br>friends</div>
+<div style="font-family:'Martian Mono',monospace;color:#B9A3E3;font-size:12px;letter-spacing:.2em">KÜCHE · BAR · BIS 02:00</div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:200px 1fr;gap:20px">
+<div style="background:#B9A3E3;height:200px;display:flex;align-items:center;justify-content:center"><div style="width:140px;height:140px;background:#E6F24A;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Bagel Fat One';color:#2B1433;font-size:52px;transform:rotate(-8deg)">d&amp;f</div></div>
+<div style="background:#E6F24A;height:200px;display:flex;align-items:center;justify-content:center;font-family:'Bagel Fat One';color:#2B1433;font-size:64px;transform:none">dans and friends</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#2B1433"></div><div style="font-size:13px"><b>Aubergine</b> #2B1433</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#E6F24A"></div><div style="font-size:13px"><b>Limette</b> #E6F24A</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#B9A3E3"></div><div style="font-size:13px"><b>Flieder</b> #B9A3E3</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#F6F1E7;border:1px solid #e6e0d4"></div><div style="font-size:13px"><b>Milch</b> #F6F1E7</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Bagel Fat One';font-size:40px">Bagel Fat One</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text / Details</div><div style="font-family:'Martian Mono';font-size:30px;padding-top:6px">Martian Mono</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:240px 1fr 260px;gap:20px;align-items:start">
+<div style="background:#F6F1E7;height:340px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#2B1433">
+<div style="font-family:'Bagel Fat One';font-size:34px;line-height:1">Drinks</div>
+<div style="font-family:'Martian Mono';font-size:11px;display:flex;justify-content:space-between"><span>NEGRONI</span><span>11</span></div>
+<div style="font-family:'Martian Mono';font-size:11px;display:flex;justify-content:space-between"><span>SPRITZ ROSA</span><span>9</span></div>
+<div style="font-family:'Martian Mono';font-size:11px;display:flex;justify-content:space-between"><span>HAUSBIER</span><span>5</span></div>
+<div style="margin-top:auto;align-self:flex-start;background:#2B1433;color:#E6F24A;font-family:'Martian Mono';font-size:11px;padding:6px 10px;border-radius:99px">HAPPY HOUR 18–19</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div style="background:#E6F24A;height:150px;padding:20px;box-sizing:border-box;display:flex;justify-content:space-between;align-items:flex-end;color:#2B1433"><div style="font-family:'Bagel Fat One';font-size:44px;line-height:.9">dans and<br>friends</div><div style="font-family:'Martian Mono';font-size:11px;text-align:right;line-height:1.6">DAN<br>GASTGEBER</div></div>
+<div style="font-size:12px;color:#6b655e">Visitenkarte · Barkarte · Social Post</div>
+</div>
+<div style="background:#2B1433;height:260px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between"><div style="font-family:'Martian Mono';font-size:11px;color:#B9A3E3">FR · SA · AB 19 UHR</div><div style="font-family:'Bagel Fat One';font-size:50px;line-height:.95;color:#E6F24A;transform:rotate(-3deg)">Komm mit allen.</div></div>
+</div>
+</sc-if>
+</div>
+
+<!-- 1d -->
+<div id="1d" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">1d</span><span style="font-weight:700;font-size:20px">Marktküche</span><span style="color:#6b655e;font-size:15px">Saisonal, Schreibmaschine, Oliv &amp; Butter</span></div>
+<div style="background:#F3E6B3;height:340px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;color:#48502A">
+<div style="font-family:'Courier Prime',monospace;font-size:13px;letter-spacing:.25em">— EST. 2026 —</div>
+<div style="font-family:'Young Serif',serif;font-size:86px;line-height:1;letter-spacing:-.01em">Dans <span style="color:#B4532A">and</span> Friends</div>
+<div style="font-family:'Courier Prime',monospace;font-size:14px;letter-spacing:.15em">KÜCHE · WEIN · GESELLSCHAFT</div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:200px 1fr;gap:20px">
+<div style="background:#FBF7EC;height:200px;display:flex;align-items:center;justify-content:center"><div style="width:120px;height:160px;background:#48502A;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Young Serif';color:#F3E6B3;font-size:42px">D&amp;F</div></div>
+<div style="background:#48502A;height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#F3E6B3"><div style="font-family:'Young Serif';font-size:56px">Dans and Friends</div><div style="font-family:'Courier Prime';font-size:12px;letter-spacing:.25em">KÜCHE · WEIN · GESELLSCHAFT</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#48502A"></div><div style="font-size:13px"><b>Olive</b> #48502A</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#F3E6B3"></div><div style="font-size:13px"><b>Butter</b> #F3E6B3</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#B4532A"></div><div style="font-size:13px"><b>Terrakotta</b> #B4532A</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#FBF7EC;border:1px solid #ebe3cf"></div><div style="font-size:13px"><b>Papier</b> #FBF7EC</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Young Serif';font-size:40px">Young Serif</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text</div><div style="font-family:'Courier Prime';font-size:38px">Courier Prime</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:240px 1fr 260px;gap:20px;align-items:start">
+<div style="background:#FBF7EC;height:340px;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;color:#48502A;text-align:center">
+<div style="font-family:'Young Serif';font-size:24px">Heute vom Markt</div>
+<div style="font-family:'Courier Prime';font-size:11px;letter-spacing:.2em;color:#B4532A">NOVEMBER</div>
+<div style="font-family:'Courier Prime';font-size:14px;line-height:1.5">Kürbis, Salbei, braune Butter<br><b>15</b></div>
+<div style="font-family:'Courier Prime';font-size:14px;line-height:1.5">Forelle, Meerrettich, Dill<br><b>24</b></div>
+<div style="margin-top:auto;font-family:'Young Serif';font-size:20px">D&amp;F</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div style="background:#F3E6B3;height:150px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;color:#48502A"><div style="font-family:'Young Serif';font-size:30px">Dans and Friends</div><div style="font-family:'Courier Prime';font-size:13px;line-height:1.5">Dan — Gastgeber<br>hallo@dansandfriends.de</div></div>
+<div style="font-size:12px;color:#6b655e">Visitenkarte · Wochenkarte · Social Post</div>
+</div>
+<div style="background:#B4532A;height:260px;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;color:#FBF7EC"><div style="font-family:'Courier Prime';font-size:12px;letter-spacing:.2em">NEU AUF DER KARTE</div><div style="font-family:'Young Serif';font-size:38px;line-height:1.1">Was der Markt heute hergibt.</div></div>
+</div>
+</sc-if>
+</div>
+
+<!-- 1e -->
+<div id="1e" style="width:880px;background:#fff;padding:32px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:12px"><span style="background:#1d1b19;color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px">1e</span><span style="font-weight:700;font-size:20px">Blockparty</span><span style="color:#6b655e;font-size:15px">Plakativ, Kobaltblau &amp; Rosé, modulare Flächen</span></div>
+<div style="background:#2340D9;height:340px;padding:36px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:4px">
+<div style="font-family:'Dela Gothic One',sans-serif;color:#FFB3C1;font-size:170px;line-height:.85;letter-spacing:-.02em">DANS</div>
+<div style="font-family:'Familjen Grotesk',sans-serif;font-weight:600;color:#fff;font-size:56px;line-height:1;letter-spacing:-.02em">and friends</div>
+</div>
+<sc-if value="{{ showSpecs }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:200px 1fr;gap:20px">
+<div style="background:#2340D9;height:200px;display:flex;align-items:center;justify-content:center"><div style="background:#FFB3C1;color:#2340D9;font-family:'Dela Gothic One';font-size:48px;padding:14px 26px;border-radius:99px">D·F</div></div>
+<div style="background:#FFB3C1;height:200px;display:flex;align-items:center;padding:0 32px;gap:16px;color:#0E1033"><span style="font-family:'Dela Gothic One';font-size:80px;line-height:1">DANS</span><span style="font-family:'Familjen Grotesk';font-weight:600;font-size:36px;line-height:1">and<br>friends</span></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#2340D9"></div><div style="font-size:13px"><b>Kobalt</b> #2340D9</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#FFB3C1"></div><div style="font-size:13px"><b>Rosé</b> #FFB3C1</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#0E1033"></div><div style="font-size:13px"><b>Nacht</b> #0E1033</div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;background:#fff;border:1px solid #ddd"></div><div style="font-size:13px"><b>Weiß</b> #FFFFFF</div></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #eee;padding-top:16px">
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Headline</div><div style="font-family:'Dela Gothic One';font-size:36px">Dela Gothic One</div></div>
+<div><div style="font-size:12px;color:#6b655e;text-transform:uppercase;letter-spacing:.1em">Text</div><div style="font-family:'Familjen Grotesk';font-size:40px;font-weight:600">Familjen Grotesk</div></div>
+</div>
+</sc-if>
+<sc-if value="{{ showApplications }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:240px 1fr 260px;gap:20px;align-items:start">
+<div style="background:#fff;outline:1px solid #e3e3e3;height:340px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;color:#0E1033;font-family:'Familjen Grotesk'">
+<div style="font-family:'Dela Gothic One';font-size:30px;color:#2340D9">KARTE</div>
+<div style="display:flex;justify-content:space-between;font-size:15px;font-weight:600"><span>Smash Burger</span><span>15</span></div>
+<div style="display:flex;justify-content:space-between;font-size:15px;font-weight:600"><span>Pommes, Aioli</span><span>6</span></div>
+<div style="display:flex;justify-content:space-between;font-size:15px;font-weight:600"><span>Bowl des Tages</span><span>13</span></div>
+<div style="margin-top:auto;background:#FFB3C1;padding:10px;font-weight:700;font-size:13px">Freunde-Platte für 4 — 52</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div style="background:#FFB3C1;height:150px;padding:20px;box-sizing:border-box;display:flex;justify-content:space-between;color:#0E1033"><div style="font-family:'Dela Gothic One';font-size:48px;color:#2340D9;line-height:1">D·F</div><div style="font-family:'Familjen Grotesk';font-size:14px;line-height:1.5;text-align:right;align-self:flex-end;font-weight:600">Dan<br>Gastgeber<br>dansandfriends.de</div></div>
+<div style="font-size:12px;color:#6b655e">Visitenkarte · Speisekarte · Social Post</div>
+</div>
+<div style="background:#2340D9;height:260px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between"><div style="align-self:flex-start;background:#FFB3C1;color:#0E1033;font-family:'Familjen Grotesk';font-weight:700;font-size:13px;padding:6px 12px;border-radius:99px">Eröffnung</div><div style="font-family:'Dela Gothic One';font-size:46px;line-height:.95;color:#fff">ALLE<br>SIND<br>DABEI</div></div>
+</div>
+</sc-if>
+</div>
+
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showSpecs&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Ansicht&quot;},&quot;showApplications&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Ansicht&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      showSpecs: this.props.showSpecs ?? true,
+      showApplications: this.props.showApplications ?? true,
+    };
+  }
+}
+</script>
+</body>
+</html>
